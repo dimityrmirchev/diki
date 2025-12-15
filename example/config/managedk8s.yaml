@@ -318,6 +318,11 @@ providers:                   # contains information about known providers
     #       justification: "justification"
     #       volumeNames:
     #       - "*" # a wildcard can be used to match against all volumes in an accepted pod
+  # - id: kyverno
+  #   name: Kyverno Policies
+  #   version: alpha
+  #   args:
+  #     policiesDir: "/kyverno/policies/best-practices" # path to kyverno policies directory
 # metadata: # optional, additional metadata to be added to summary json report
 #   foo: bar
 #   bar:

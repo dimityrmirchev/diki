@@ -118,6 +118,7 @@ require (
 	github.com/nexucis/lamenv v0.5.2 // indirect
 	github.com/open-telemetry/opentelemetry-operator v0.139.0 // indirect
 	github.com/opencontainers/go-digest v1.0.0 // indirect
+	github.com/openreports/reports-api v0.2.1 // indirect
 	github.com/perses/common v0.28.0 // indirect
 	github.com/perses/perses v0.52.0 // indirect
 	github.com/perses/perses-operator v0.2.0 // indirect
