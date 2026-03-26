@@ -7,3 +7,4 @@ images:
 - name: diki-ops
   sourceRepository: github.com/gardener/diki
   repository: europe-docker.pkg.dev/gardener-project/releases/gardener/diki-ops
+  tag: v0.21.1

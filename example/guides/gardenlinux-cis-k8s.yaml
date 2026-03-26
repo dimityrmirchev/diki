@@ -1,0 +1,21 @@
+providers:
+- id: managedk8s
+  name: "Managed Kubernetes"
+  metadata:
+    foo: bar
+  args:
+    kubeconfigPath: "kubeconfig.yaml"
+  rulesets:
+  - id: gardenlinux-cis
+    name: "GardenLinux CIS Benchmark"
+    version: v0.1.0
+    args:
+      nodeGroupByLabels:
+      - worker.gardener.cloud/pool
+    ruleOptions:
+    - ruleID: "3001"
+      args: {}
+    - ruleID: "3002"
+      args: {}
+output:
+  minStatus: Passed
